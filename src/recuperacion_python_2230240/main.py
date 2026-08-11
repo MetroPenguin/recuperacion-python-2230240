@@ -13,7 +13,7 @@ from recuperacion_python_2230240.services import (
 
 def mostrar_menu():
     print("\n" + "=" * 40)
-    print(" 📚 SISTEMA DE BIBLIOTECA (Variante 02)")
+    print(" 📚 SISTEMA DE BIBLIOTECA ")
     print("=" * 40)
     print("1. Registrar un libro")
     print("2. Mostrar todos los libros")
