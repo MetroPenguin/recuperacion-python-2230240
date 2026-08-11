@@ -1,10 +1,19 @@
+# Ambientes virtuales
 .venv/
+
+# Archivos temporales y cachés de Python
 __pycache__/
 *.py[cod]
+
+# Cachés de herramientas de testing y formato
 .pytest_cache/
 .ruff_cache/
 .coverage
 htmlcov/
+
+# Configuraciones de editores de código (VS Code, PyCharm, etc.)
 .vscode/
 .idea/
+
+# Archivos ocultos del sistema operativo (Mac)
 .DS_Store
